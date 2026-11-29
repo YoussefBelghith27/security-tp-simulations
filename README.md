@@ -41,9 +41,3 @@ cr/systemes/  cr/reseaux/      comptes rendus PDF
 activepresenter/systemes/  activepresenter/reseaux/   projets .approj
 livrables/systemes/tp3-secure-server/   scripts et configurations du TP3
 ```
-
-## Origine des écrans
-
-Les écrans sont reconstitués à partir des configurations et des commandes des énoncés : ce sont des résultats attendus, signalés comme tels. Les sorties OpenSSL des TP8.1 et TP8.3 proviennent d'une exécution réelle.
-
-Sites séparés par partie : [Sécurité des systèmes](https://youssefbelghith27.github.io/security-systems-tp-simulations/) · [Sécurité des réseaux](https://youssefbelghith27.github.io/security-network-tp-simulations/)
