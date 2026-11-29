@@ -1,0 +1,77 @@
+/* Atelier Technologies WAN — palette tirée de GNS3 : liaisons série rouges, ports verts, routeurs bleu-vert */
+:root {
+  --paper: #edf1f4;
+  --paper-2: #e2e8ed;
+  --surface: #ffffff;
+  --ink: #15253b;
+  --muted: #56677b;
+  --line: #c8d2db;
+  --router: #2e7f86;
+  --router-dark: #1f5d63;
+  --serial: #d23b33;
+  --port: #2db24a;
+  --hint: #fff3b0;
+  --console: #000000;
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --font: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font); font-size: 16px; line-height: 1.55;
+  font-variation-settings: "wdth" 100;
+}
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--router); outline-offset: 2px; border-radius: 4px; }
+code, .cmd { font-family: var(--mono); font-size: .86em; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: .45em; justify-content: center;
+  font: 600 .92rem/1 var(--font); text-decoration: none; cursor: pointer;
+  padding: .7em 1.05em; border-radius: var(--radius-s); border: 1.5px solid var(--ink);
+  background: transparent; color: var(--ink); transition: background .15s, color .15s, transform .1s;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--ink); color: var(--paper); }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--router); border-color: var(--router); color: #fff; }
+.btn-primary:hover { background: var(--router-dark); border-color: var(--router-dark); color: #fff; }
+.btn-quiet { border-color: var(--line); color: var(--muted); }
+.btn-quiet:hover { background: var(--paper-2); color: var(--ink); }
+.btn svg { width: 1.05em; height: 1.05em; flex: none; }
+
+.badge {
+  display: inline-flex; align-items: center; gap: .4em; font-size: .78rem; font-weight: 600;
+  padding: .22em .6em; border-radius: 999px; background: var(--paper-2); color: var(--muted);
+}
+.badge::before { content: ""; width: .5em; height: .5em; border-radius: 50%; background: currentColor; }
+.badge.real { background: #dcf3e2; color: #1d7a34; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition: none !important; }
+}
+
+/* ---------- Site final : deux parties ---------- */
+.zone { stroke-width: 1.5; stroke-dasharray: 6 4; }
+.zone-sys { fill: #e6f3f3; stroke: #8cc3c6; }
+.zone-net { fill: #f3eaf6; stroke: #c6a3d3; }
+.zone-label { font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.zl-sys { fill: #1f5d63; } .zl-net { fill: #6a2f7e; }
+.partnav { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-net { background: #7a3b8f; border-color: #7a3b8f; color: #fff; }
+.btn-net:hover { background: #5f2c70; border-color: #5f2c70; color: #fff; }
+.part { margin: 46px 0 10px; scroll-margin-top: 16px; }
+.parthead { border-radius: 14px; padding: 26px 30px; color: #fff; margin-bottom: 8px; }
+.part-sys .parthead { background: linear-gradient(120deg, #1f5d63, #2e7f86); }
+.part-net .parthead { background: linear-gradient(120deg, #5f2c70, #8a4aa0); }
+.parthead h2 { margin: 6px 0 8px; font-size: 1.9rem; color: #fff; }
+.parthead p { margin: 0 0 6px; max-width: 80ch; opacity: .93; }
+.parthead .partfacts { font-weight: 600; opacity: 1; margin-top: 10px; }
+.parttag { display: inline-block; background: rgba(255,255,255,.18); padding: 3px 10px; border-radius: 99px; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.part-net .btn-primary { background: #7a3b8f; border-color: #7a3b8f; }
+.part-net .btn-primary:hover { background: #5f2c70; border-color: #5f2c70; }
+.part-net .group h2 { color: #5f2c70; }
+.part-net .tp .num { color: #7a3b8f; }

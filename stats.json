@@ -1,0 +1,80 @@
+{
+ "tp1-secure-router": {
+  "part": "sys",
+  "slides": 53,
+  "commands": 36,
+  "clicks": 0
+ },
+ "tp2-scan-vuln": {
+  "part": "sys",
+  "slides": 50,
+  "commands": 27,
+  "clicks": 5
+ },
+ "tp3-secure-server": {
+  "part": "sys",
+  "slides": 94,
+  "commands": 65,
+  "clicks": 0
+ },
+ "tp81-pki": {
+  "part": "sys",
+  "slides": 40,
+  "commands": 23,
+  "clicks": 0
+ },
+ "tp82-openldap": {
+  "part": "sys",
+  "slides": 34,
+  "commands": 19,
+  "clicks": 0
+ },
+ "tp83-pki-ldap": {
+  "part": "sys",
+  "slides": 53,
+  "commands": 32,
+  "clicks": 2
+ },
+ "tp9-vpn-ipsec": {
+  "part": "sys",
+  "slides": 56,
+  "commands": 39,
+  "clicks": 0
+ },
+ "tp2-radius": {
+  "part": "net",
+  "slides": 59,
+  "commands": 31,
+  "clicks": 7
+ },
+ "tp3-8021x": {
+  "part": "net",
+  "slides": 41,
+  "commands": 19,
+  "clicks": 5
+ },
+ "tp4-hsrp": {
+  "part": "net",
+  "slides": 38,
+  "commands": 22,
+  "clicks": 0
+ },
+ "tp5-acl": {
+  "part": "net",
+  "slides": 39,
+  "commands": 21,
+  "clicks": 0
+ },
+ "tp6-ips": {
+  "part": "net",
+  "slides": 40,
+  "commands": 25,
+  "clicks": 0
+ },
+ "tp7-asa": {
+  "part": "net",
+  "slides": 38,
+  "commands": 24,
+  "clicks": 0
+ }
+}
